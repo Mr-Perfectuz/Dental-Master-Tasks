@@ -1,0 +1,193 @@
+{
+    "lectures": [
+        {
+            "id": "1",
+            "title": "치과 임플란트 기초 강의",
+            "instructor": "김치과",
+            "date": "2024-01-15",
+            "startTime": "09:00",
+            "endTime": "11:00",
+            "description": "치과 임플란트의 기본 원리와 수술 기법에 대해 학습합니다. 임플란트 식립의 단계별 과정과 주의사항을 다룹니다.",
+            "materials": [
+                {
+                    "id": "1",
+                    "name": "임플란트 기초 강의자료.pdf",
+                    "type": "pdf",
+                    "url": "/materials/implant-basics.pdf",
+                    "size": "3.2MB"
+                },
+                {
+                    "id": "2",
+                    "name": "임플란트 수술 동영상",
+                    "type": "video",
+                    "url": "/materials/implant-surgery.mp4",
+                    "size": "45.8MB"
+                }
+            ],
+            "category": "임플란트",
+            "room": "A101",
+            "maxParticipants": 25,
+            "currentParticipants": 20
+        },
+        {
+            "id": "2",
+            "title": "치과 보철학 심화 과정",
+            "instructor": "이보철",
+            "date": "2024-01-16",
+            "startTime": "14:00",
+            "endTime": "16:00",
+            "description": "치과 보철의 고급 기법과 최신 트렌드를 학습합니다. 디지털 보철과 CAD/CAM 시스템 활용법을 다룹니다.",
+            "materials": [
+                {
+                    "id": "3",
+                    "name": "보철학 심화 강의자료.pdf",
+                    "type": "pdf",
+                    "url": "/materials/prosthodontics-advanced.pdf",
+                    "size": "4.1MB"
+                },
+                {
+                    "id": "4",
+                    "name": "CAD/CAM 시스템 가이드",
+                    "type": "document",
+                    "url": "/materials/cad-cam-guide.pdf",
+                    "size": "2.8MB"
+                }
+            ],
+            "category": "보철",
+            "room": "B203",
+            "maxParticipants": 20,
+            "currentParticipants": 18
+        },
+        {
+            "id": "3",
+            "title": "소아치과 치료 기법",
+            "instructor": "박소아",
+            "date": "2024-01-17",
+            "startTime": "10:00",
+            "endTime": "12:00",
+            "description": "소아치과에서의 특별한 치료 기법과 환자 관리 방법을 학습합니다. 아이들의 심리적 안정을 위한 접근법도 포함됩니다.",
+            "materials": [
+                {
+                    "id": "5",
+                    "name": "소아치과 치료 매뉴얼.pdf",
+                    "type": "pdf",
+                    "url": "/materials/pediatric-dentistry.pdf",
+                    "size": "3.5MB"
+                },
+                {
+                    "id": "6",
+                    "name": "소아 환자 관리 가이드",
+                    "type": "document",
+                    "url": "/materials/pediatric-care.pdf",
+                    "size": "1.9MB"
+                }
+            ],
+            "category": "소아치과",
+            "room": "C305",
+            "maxParticipants": 30,
+            "currentParticipants": 25
+        },
+        {
+            "id": "4",
+            "title": "치주과 수술 기법",
+            "instructor": "최치주",
+            "date": "2024-01-18",
+            "startTime": "13:00",
+            "endTime": "15:00",
+            "description": "치주질환의 진단과 치료 기법을 학습합니다. 치주 수술의 다양한 기법과 최신 치료 방법을 다룹니다.",
+            "materials": [
+                {
+                    "id": "7",
+                    "name": "치주과 수술 가이드.pdf",
+                    "type": "pdf",
+                    "url": "/materials/periodontics-surgery.pdf",
+                    "size": "5.2MB"
+                }
+            ],
+            "category": "치주과",
+            "room": "A101",
+            "maxParticipants": 22,
+            "currentParticipants": 18
+        },
+        {
+            "id": "5",
+            "title": "구강악안면외과 기초",
+            "instructor": "정악안",
+            "date": "2024-01-19",
+            "startTime": "15:00",
+            "endTime": "17:00",
+            "description": "구강악안면외과의 기본 원리와 수술 기법을 학습합니다. 사랑니 발치와 복잡한 수술 케이스를 다룹니다.",
+            "materials": [
+                {
+                    "id": "8",
+                    "name": "악안면외과 기초 강의자료.pdf",
+                    "type": "pdf",
+                    "url": "/materials/oral-surgery-basics.pdf",
+                    "size": "4.8MB"
+                },
+                {
+                    "id": "9",
+                    "name": "사랑니 발치 동영상",
+                    "type": "video",
+                    "url": "/materials/wisdom-tooth-extraction.mp4",
+                    "size": "38.5MB"
+                }
+            ],
+            "category": "악안면외과",
+            "room": "B203",
+            "maxParticipants": 28,
+            "currentParticipants": 24
+        },
+        {
+            "id": "6",
+            "title": "치과 방사선학",
+            "instructor": "한방사",
+            "date": "2024-01-20",
+            "startTime": "09:00",
+            "endTime": "11:00",
+            "description": "치과 방사선 촬영 기법과 판독법을 학습합니다. CBCT와 파노라마 촬영의 차이점과 활용법을 다룹니다.",
+            "materials": [
+                {
+                    "id": "10",
+                    "name": "치과 방사선학 강의자료.pdf",
+                    "type": "pdf",
+                    "url": "/materials/dental-radiology.pdf",
+                    "size": "6.1MB"
+                },
+                {
+                    "id": "11",
+                    "name": "CBCT 판독 가이드",
+                    "type": "document",
+                    "url": "/materials/cbct-guide.pdf",
+                    "size": "3.3MB"
+                }
+            ],
+            "category": "방사선학",
+            "room": "D401",
+            "maxParticipants": 35,
+            "currentParticipants": 30
+        },
+        {
+            "id": "7",
+            "title": "치과 마취학",
+            "instructor": "조마취",
+            "date": "2024-01-21",
+            "startTime": "14:00",
+            "endTime": "16:00",
+            "description": "치과에서 사용되는 다양한 마취 기법을 학습합니다. 국소마취와 전신마취의 적응증과 주의사항을 다룹니다.",
+            "materials": [
+                {
+                    "id": "12",
+                    "name": "치과 마취학 매뉴얼.pdf",
+                    "type": "pdf",
+                    "url": "/materials/dental-anesthesia.pdf",
+                    "size": "4.5MB"
+                }
+            ],
+            "category": "마취학",
+            "room": "A101",
+            "maxParticipants": 25,
+            "currentParticipants": 22
+        }
+    ]
+}

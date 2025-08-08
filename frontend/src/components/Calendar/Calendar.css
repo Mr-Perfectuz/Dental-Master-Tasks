@@ -1,0 +1,58 @@
+.calendar-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.calendar-content {
+    padding: 20px;
+}
+
+.calendar-daily {
+    padding: 20px;
+}
+
+.daily-header {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.daily-header h2 {
+    color: #333;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.daily-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.lecture-card {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.lecture-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.lecture-card h3 {
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.lecture-card p {
+    color: #666;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
